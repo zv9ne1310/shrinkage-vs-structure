@@ -4,9 +4,6 @@
 A walk-forward comparison of seven allocation methods on 10 asset-class ETFs, with transaction
 costs, a Michaud-style resampling experiment, and an interactive Streamlit dashboard.
 
-> Add your best 2-3 charts here (equity curves, weight stability, resampling cloud) once you
-> have run the study on live data. Screenshots: `outputs/` or the exported `docs/index.html`.
-
 ## Methods
 Equal Weight · Inverse Volatility · Minimum Variance · Mean-Variance (sample covariance) ·
 Mean-Variance (Ledoit-Wolf covariance) · Risk Parity · Hierarchical Risk Parity (HRP)
