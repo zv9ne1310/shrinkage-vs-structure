@@ -4,12 +4,11 @@
 
 A research project and interactive website that tests **seven portfolio-allocation methods** on a universe of **10 asset-class ETFs**, using a strict walk-forward backtest with realistic transaction costs. It then runs a **resampling experiment** that shows, visually, how estimation error makes "optimal" portfolios unstable.
 
-**Live app:** `https://shrinkage-vs-structure-8xhpgexjpcg78ujb4maaaq.streamlit.app` &nbsp;|&nbsp; **Static report:** `<your-github-pages-link>`
+**Live app:** `https://shrinkage-vs-structure-8xhpgexjpcg78ujb4maaaq.streamlit.app`
 
 > *General information and education only. Not financial advice. See the [disclaimer](#disclaimer).*
 
-![Equity curves](docs/img/equity.png)
-*(Replace with your screenshots after running on live data: equity curves, weight instability, resampling scatter.)*
+<img width="1663" height="656" alt="image" src="https://github.com/user-attachments/assets/d3e5acab-9f86-4e43-a11b-5cc47af8e7fb" />
 
 ---
 
