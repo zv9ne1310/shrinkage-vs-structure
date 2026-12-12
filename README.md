@@ -1,4 +1,4 @@
-# Shrinkage vs. Structure
+
 
 **Does the "mathematically optimal" portfolio beat simple methods out-of-sample?**
 A walk-forward comparison of seven allocation methods on 10 asset-class ETFs, with transaction
@@ -7,6 +7,10 @@ costs, a Michaud-style resampling experiment, and an interactive Streamlit dashb
 ## Methods
 Equal Weight · Inverse Volatility · Minimum Variance · Mean-Variance (sample covariance) ·
 Mean-Variance (Ledoit-Wolf covariance) · Risk Parity · Hierarchical Risk Parity (HRP)
+<img width="1612" height="675" alt="image" src="https://github.com/user-attachments/assets/16b58b60-3ba3-427a-a786-33fb6af85b30" />
+<img width="1624" height="803" alt="image" src="https://github.com/user-attachments/assets/da9d094f-c23c-497e-82e4-0b2131ce68e0" />
+<img width="1663" height="656" alt="image" src="https://github.com/user-attachments/assets/dfa83f50-fd53-40e7-a0ca-17c9015abd7e" />
+
 
 ## Key design choices
 - **No look-ahead:** each month-end rebalance uses only the trailing window (default 3 years).
