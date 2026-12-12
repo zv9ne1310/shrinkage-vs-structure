@@ -4,7 +4,7 @@
 
 A research project and interactive website that tests **seven portfolio-allocation methods** on a universe of **10 asset-class ETFs**, using a strict walk-forward backtest with realistic transaction costs. It then runs a **resampling experiment** that shows, visually, how estimation error makes "optimal" portfolios unstable.
 
-**Live app:** `<your-streamlit-link>` &nbsp;|&nbsp; **Static report:** `<your-github-pages-link>`
+**Live app:** `[<your-streamlit-link>](https://shrinkage-vs-structure-8xhpgexjpcg78ujb4maaaq.streamlit.app/)` &nbsp;|&nbsp; **Static report:** `<your-github-pages-link>`
 
 > *General information and education only. Not financial advice. See the [disclaimer](#disclaimer).*
 
